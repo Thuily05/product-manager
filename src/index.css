@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #e5b2d2;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #e5b2d2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+}
+button:hover {
+  border-color: #e5b2d2;
+}
+button:focus,
+button:focus-visible {
+  outline: "none";
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #e5b2d2;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+@keyframes bounce-spring {
+  0% {
+    transform: translateY(0) scaleY(1);
+  }
+  30% {
+    transform: translateY(-14px) scaleY(0.95);
+  }
+  50% {
+    transform: translateY(-18px) scaleY(1);
+  }
+  70% {
+    transform: translateY(-6px) scaleY(1.05);
+  }
+  85% {
+    transform: translateY(-14px) scaleY(0.98);
+  }
+  100% {
+    transform: translateY(0) scaleY(1);
+  }
+}
+@keyframes bounce-click {
+  0% {
+    transform: scale(1);
+  }
+  20% {
+    transform: scale(0.9) translateY(4px);
+  }
+  50% {
+    transform: scale(1.1) translateY(-8px);
+  }
+  75% {
+    transform: scale(0.97) translateY(-2px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+  }
+}
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+.demo-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: flex-end;
+  padding: 2rem 1rem 1rem;
+}
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.label {
+  font-size: 12px;
+  text-align: center;
+}
+button.demo-btn {
+  padding: 10px 20px;
+  border: 0.5px solid #e5b2d2;
+  font-size: 14px;
+  cursor: pointer;
+  min-width: 120px;
+  border-radius: 12px;
+  background-color: white;
+}
+.btn-loop {
+  animation: bounce 0.8s ease-in-out infinite;
+}
+.btn-loop:hover {
+  animation-play-state: paused;
+}
+.btn-shake {
+  animation: shake 0.5s ease-in-out infinite;
+}
+.btn-shake:hover {
+  animation-play-state: paused;
+}
+/* Label của Form.Item */
+.ant-form-item-label label:hover {
+  color: #e5b2d2;
+}
+
+.ant-upload:hover .ant-btn {
+  color: #e5b2d2 !important;
+  border-color: #e5b2d2 !important;
+}
